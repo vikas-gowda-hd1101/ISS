@@ -1,0 +1,11 @@
+{
+  "python.defaultInterpreterPath": "C:\\Python314\\python.exe",
+  "python.analysis.extraPaths": [
+    "C:\\Users\\manju\\Downloads\\NASA\\ISS-AI-Project",
+    "C:\\Users\\manju\\Downloads\\NASA\\ISS-AI-Project\\src"
+  ],
+  "python.autoComplete.extraPaths": [
+    "C:\\Users\\manju\\Downloads\\NASA\\ISS-AI-Project",
+    "C:\\Users\\manju\\Downloads\\NASA\\ISS-AI-Project\\src"
+  ]
+}

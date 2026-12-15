@@ -1,0 +1,20 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+port = 8501
+enableCORS = false
+enableXsrfProtection = false
+
+[theme]
+base = "dark"
+primaryColor = "#0284c7"
+backgroundColor = "#070b13"
+secondaryBackgroundColor = "#0b111e"
+textColor = "#cbd5e1"
+font = "sans serif"
